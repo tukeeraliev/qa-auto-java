@@ -1,5 +1,0 @@
-[2026-11-30T18:55:45.897Z] [SEVERE] https://www.saucedemo.com/assets/index-DnLqFcJI.js 3 Permissions policy violation: unload is not allowed in this document.
-[2026-11-30T18:55:45.959Z] [SEVERE] https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN - Failed to load resource: the server responded with a status of 401 (Unauthorized)
-[2026-11-30T18:55:45.993Z] [SEVERE] https://www.saucedemo.com/assets/index-DnLqFcJI.js 3 Permissions policy violation: unload is not allowed in this document.
-[2026-11-30T18:55:46.026Z] [SEVERE] https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN - Failed to load resource: the server responded with a status of 401 (Unauthorized)
-[2026-11-30T18:55:46.027Z] [SEVERE] https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN - Failed to load resource: the server responded with a status of 401 (Unauthorized)
