@@ -1,9 +1,0 @@
-➡️ REQUEST
-DELETE https://restful-booker.herokuapp.com/booking/3378
-
-HEADERS:
-Cookie: token=63d93c6955560e6
-Accept: */*
-Content-Type: application/json
-
-BODY:
