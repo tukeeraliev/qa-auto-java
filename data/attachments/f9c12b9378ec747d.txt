@@ -1,0 +1,8 @@
+➡️ REQUEST
+GET https://restful-booker.herokuapp.com/booking/5426
+
+HEADERS:
+Accept: */*
+Content-Type: application/json
+
+BODY:
